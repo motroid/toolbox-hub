@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://motroid.github.io/toolbox-hub/sitemap.xml
